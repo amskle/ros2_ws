@@ -1,0 +1,45 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from system_monitor/msg/SystemInfo.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module system_monitor {
+  module msg {
+    @verbatim (language="comment", text=
+      "系统信息自定义消息")
+    struct SystemInfo {
+      @verbatim (language="comment", text=
+        "记录信息的时间")
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "主机名称")
+      string hostname;
+
+      @verbatim (language="comment", text=
+        "CPU使用率 (%)")
+      float cpu_percent;
+
+      @verbatim (language="comment", text=
+        "内存使用率 (%)")
+      float mem_percent;
+
+      @verbatim (language="comment", text=
+        "内存总大小 (MB)")
+      double mem_total_mb;
+
+      @verbatim (language="comment", text=
+        "剩余内存 (MB)")
+      double mem_free_mb;
+
+      @verbatim (language="comment", text=
+        "网络累计接收数据量 (MB)")
+      double net_recv_mb;
+
+      @verbatim (language="comment", text=
+        "网络累计发送数据量 (MB)")
+      double net_sent_mb;
+    };
+  };
+};

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "system_monitor__py",
+		"source" : "/home/paul/ros/ros2_ws/build/system_monitor/system_monitor__py"
+	}
+}

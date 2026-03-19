@@ -1,0 +1,79 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target"
+		],
+		"files" : 
+		[
+			"/home/paul/ros/ros2_ws/build/system_monitor/system_monitor__py/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 34,
+				"parent" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "system_monitor::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "system_monitor__py::@79aab2c7db42f1f9295e",
+	"name" : "system_monitor__py",
+	"paths" : 
+	{
+		"build" : "system_monitor__py",
+		"source" : "/home/paul/ros/ros2_ws/build/system_monitor/system_monitor__py"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "/home/paul/ros/ros2_ws/build/system_monitor/system_monitor__py/CMakeFiles/system_monitor__py",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/paul/ros/ros2_ws/build/system_monitor/system_monitor__py/CMakeFiles/system_monitor__py.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_py/system_monitor/_system_monitor_s.ep.rosidl_typesupport_fastrtps_c.c.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

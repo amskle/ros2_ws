@@ -1,0 +1,259 @@
+[0.000000] (-) TimerEvent: {}
+[0.000422] (system_monitor) JobQueued: {'identifier': 'system_monitor', 'dependencies': OrderedDict()}
+[0.000634] (system_monitor) JobStarted: {'identifier': 'system_monitor'}
+[0.009661] (system_monitor) JobProgress: {'identifier': 'system_monitor', 'progress': 'cmake'}
+[0.010812] (system_monitor) JobProgress: {'identifier': 'system_monitor', 'progress': 'build'}
+[0.010866] (system_monitor) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/paul/ros/ros2_ws/build/system_monitor', '--', '-j20', '-l20'], 'cwd': '/home/paul/ros/ros2_ws/build/system_monitor', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890'), ('no_proxy', '172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,192.168.*,127.*,localhost,<local>'), ('USER', 'paul'), ('GIT_ASKPASS', '/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/paul/ros/ros2_ws/install/system_monitor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/paul'), ('OLDPWD', '/home/paul/ros'), ('TERM_PROGRAM_VERSION', '1.111.0'), ('NO_PROXY', '172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,192.168.*,127.*,localhost,<local>'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-957c904e-40ad-491d-81fa-f059c2c2bcbd.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/paul/.vscode-server/extensions/ms-python.debugpy-2025.18.0/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('WINDOWS_IP', '10.255.255.254'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/paul/ros/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'paul'), ('NAME', 'Code'), ('WSL_INTEROP', '/run/WSL/527_interop'), ('http_proxy', 'http://127.0.0.1:7890'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_SSE_PORT', '47045'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/paul/.npm-global/bin:/home/paul/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/paul/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/bin/remote-cli:/home/paul/.npm-global/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.3.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Users/deng/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/libnvvp:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Recovery/OEM/Backup/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2024.1.1/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/a/mingw64/bin:/mnt/a/cmake/bin:/mnt/c/Users/deng/AppData/Local/Programs/cursor/resources/app/bin:/mnt/a/anaconda:/mnt/a/anaconda/Scripts:/mnt/a/anaconda/Library/bin:/mnt/a/SDL2-devel-2.26.5-VC/SDL2-2.26.5/lib/x64:/mnt/a/Qt/6.9.2/mingw_64/bin:/mnt/a/jdk21/bin:/mnt/a/Git/cmd:/mnt/a/cursor/resources/app/bin:/mnt/a/MySQL/Server/bin:/mnt/a/Docker/resources/bin:/mnt/a/Maven/apache-maven-3.9.12-bin/apache-maven-3.9.12/bin:/mnt/a/MySQL/Shell/bin/:/mnt/c/Users/deng/scoop/shims:/mnt/a/python/Scripts/:/mnt/a/python/:/mnt/c/Users/deng/AppData/Local/Microsoft/WindowsApps:/mnt/a/PyCharm Community Edition 2024.3/bin:/mnt/e/min/MinGW/bin:/mnt/c/Users/deng/AppData/Local/Programs/Ollama:/mnt/a/IntelliJ IDEA Community Edition 2024.3.3/bin:/mnt/a/SDL2-devel-2.26.5-VC/SDL2-2.26.5/lib/x64:/mnt/a/CLion 2025.1.3/bin:/mnt/a/vscode/Microsoft VS Code/bin:/snap/bin:/home/paul/.vscode-server/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/paul/.vscode-server/extensions/ms-python.debugpy-2025.18.0/.noConfigDebugAdapterEndpoints/endpoint-37494a1f08c8b1ac.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/home/paul/.vscode-server/data/User/workspaceStorage/462f2ccda11cd7e1cf36b6e791a17c12/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-36c8077588.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/paul/ros/ros2_ws/install/system_monitor:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/paul/ros/ros2_ws/build/system_monitor'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/paul/ros/ros2_ws/install/system_monitor:/opt/ros/humble'), ('WSLENV', 'ELECTRON_RUN_AS_NODE/w:')]), 'shell': False}
+[0.099498] (-) TimerEvent: {}
+[0.103041] (system_monitor) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_generator_c\x1b[0m\n'}
+[0.103219] (system_monitor) StdoutLine: {'line': b'[  3%] Built target system_monitor__cpp\n'}
+[0.113341] (system_monitor) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_copy_system_monitor\n'}
+[0.117096] (system_monitor) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[0.117396] (system_monitor) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[0.117608] (system_monitor) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_cpp\x1b[0m\n'}
+[0.121224] (system_monitor) StdoutLine: {'line': b'[  8%] Built target system_monitor__rosidl_generator_c_autogen\n'}
+[0.130982] (system_monitor) StdoutLine: {'line': b'[  8%] Built target system_monitor__rosidl_typesupport_cpp_autogen\n'}
+[0.131559] (system_monitor) StdoutLine: {'line': b'[  8%] Built target system_monitor__rosidl_typesupport_introspection_cpp_autogen\n'}
+[0.131738] (system_monitor) StdoutLine: {'line': b'[  8%] Built target system_monitor__rosidl_typesupport_fastrtps_cpp_autogen\n'}
+[0.137045] (system_monitor) StdoutLine: {'line': b'[ 14%] Built target system_monitor__rosidl_generator_c\n'}
+[0.147242] (system_monitor) StdoutLine: {'line': b'[ 21%] Built target system_monitor__rosidl_typesupport_cpp\n'}
+[0.149597] (system_monitor) StdoutLine: {'line': b'[ 27%] Built target system_monitor__rosidl_typesupport_fastrtps_cpp\n'}
+[0.150304] (system_monitor) StdoutLine: {'line': b'[ 34%] Built target system_monitor__rosidl_typesupport_introspection_cpp\n'}
+[0.153425] (system_monitor) StdoutLine: {'line': b'[ 36%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_c\x1b[0m\n'}
+[0.153819] (system_monitor) StdoutLine: {'line': b'[ 37%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[0.154467] (system_monitor) StdoutLine: {'line': b'[ 39%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[0.162466] (system_monitor) StdoutLine: {'line': b'[ 40%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target publisher_node\x1b[0m\n'}
+[0.163717] (system_monitor) StdoutLine: {'line': b'[ 42%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target subscriber_gui_node\x1b[0m\n'}
+[0.168951] (system_monitor) StdoutLine: {'line': b'[ 42%] Built target system_monitor__rosidl_typesupport_introspection_c_autogen\n'}
+[0.169867] (system_monitor) StdoutLine: {'line': b'[ 42%] Built target system_monitor__rosidl_typesupport_c_autogen\n'}
+[0.172746] (system_monitor) StdoutLine: {'line': b'[ 42%] Built target system_monitor__rosidl_typesupport_fastrtps_c_autogen\n'}
+[0.177561] (system_monitor) StdoutLine: {'line': b'[ 42%] Built target publisher_node_autogen\n'}
+[0.185347] (system_monitor) StdoutLine: {'line': b'[ 49%] Built target system_monitor__rosidl_typesupport_c\n'}
+[0.186031] (system_monitor) StdoutLine: {'line': b'[ 55%] Built target system_monitor__rosidl_typesupport_introspection_c\n'}
+[0.188523] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target publisher_node\x1b[0m\n'}
+[0.190961] (system_monitor) StdoutLine: {'line': b'[ 62%] Built target system_monitor__rosidl_typesupport_fastrtps_c\n'}
+[0.199651] (-) TimerEvent: {}
+[0.200025] (system_monitor) StdoutLine: {'line': b'[ 67%] Built target publisher_node\n'}
+[0.204726] (system_monitor) StdoutLine: {'line': b'[ 67%] Built target system_monitor\n'}
+[0.220330] (system_monitor) StdoutLine: {'line': b'[ 68%] Built target system_monitor__py\n'}
+[0.234868] (system_monitor) StdoutLine: {'line': b'[ 70%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_generator_py\x1b[0m\n'}
+[0.248455] (system_monitor) StdoutLine: {'line': b'[ 70%] Built target system_monitor__rosidl_generator_py_autogen\n'}
+[0.264380] (system_monitor) StdoutLine: {'line': b'[ 75%] Built target system_monitor__rosidl_generator_py\n'}
+[0.268445] (system_monitor) StdoutLine: {'line': b'running egg_info\n'}
+[0.268993] (system_monitor) StdoutLine: {'line': b'writing system_monitor.egg-info/PKG-INFO\n'}
+[0.269382] (system_monitor) StdoutLine: {'line': b'writing dependency_links to system_monitor.egg-info/dependency_links.txt\n'}
+[0.269635] (system_monitor) StdoutLine: {'line': b'writing top-level names to system_monitor.egg-info/top_level.txt\n'}
+[0.272168] (system_monitor) StdoutLine: {'line': b"reading manifest file 'system_monitor.egg-info/SOURCES.txt'\n"}
+[0.273050] (system_monitor) StdoutLine: {'line': b"writing manifest file 'system_monitor.egg-info/SOURCES.txt'\n"}
+[0.278631] (system_monitor) StdoutLine: {'line': b'[ 77%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[0.278952] (system_monitor) StdoutLine: {'line': b'[ 78%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[0.280873] (system_monitor) StdoutLine: {'line': b'[ 80%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[0.290702] (system_monitor) StdoutLine: {'line': b'[ 80%] Built target ament_cmake_python_build_system_monitor_egg\n'}
+[0.292648] (system_monitor) StdoutLine: {'line': b'[ 80%] Built target system_monitor__rosidl_typesupport_c__pyext_autogen\n'}
+[0.294658] (system_monitor) StdoutLine: {'line': b'[ 80%] Built target system_monitor__rosidl_typesupport_fastrtps_c__pyext_autogen\n'}
+[0.296242] (system_monitor) StdoutLine: {'line': b'[ 80%] Built target system_monitor__rosidl_typesupport_introspection_c__pyext_autogen\n'}
+[0.299772] (-) TimerEvent: {}
+[0.308497] (system_monitor) StdoutLine: {'line': b'[ 85%] Built target system_monitor__rosidl_typesupport_c__pyext\n'}
+[0.310112] (system_monitor) StdoutLine: {'line': b'[ 90%] Built target system_monitor__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.310317] (system_monitor) StdoutLine: {'line': b'[ 95%] Built target system_monitor__rosidl_typesupport_introspection_c__pyext\n'}
+[0.399890] (-) TimerEvent: {}
+[0.493708] (system_monitor) StdoutLine: {'line': b'[ 95%] Built target subscriber_gui_node_autogen\n'}
+[0.500171] (-) TimerEvent: {}
+[0.504648] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target subscriber_gui_node\x1b[0m\n'}
+[0.516346] (system_monitor) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding CXX object CMakeFiles/subscriber_gui_node.dir/src/subscriber_gui_node.cpp.o\x1b[0m\n'}
+[0.600329] (-) TimerEvent: {}
+[0.700844] (-) TimerEvent: {}
+[0.801161] (-) TimerEvent: {}
+[0.901563] (-) TimerEvent: {}
+[1.001917] (-) TimerEvent: {}
+[1.102238] (-) TimerEvent: {}
+[1.202622] (-) TimerEvent: {}
+[1.302955] (-) TimerEvent: {}
+[1.403317] (-) TimerEvent: {}
+[1.503772] (-) TimerEvent: {}
+[1.604083] (-) TimerEvent: {}
+[1.704623] (-) TimerEvent: {}
+[1.805029] (-) TimerEvent: {}
+[1.905414] (-) TimerEvent: {}
+[2.005719] (-) TimerEvent: {}
+[2.106021] (-) TimerEvent: {}
+[2.206425] (-) TimerEvent: {}
+[2.306876] (-) TimerEvent: {}
+[2.407349] (-) TimerEvent: {}
+[2.507695] (-) TimerEvent: {}
+[2.608076] (-) TimerEvent: {}
+[2.708455] (-) TimerEvent: {}
+[2.808990] (-) TimerEvent: {}
+[2.909483] (-) TimerEvent: {}
+[3.009862] (-) TimerEvent: {}
+[3.110173] (-) TimerEvent: {}
+[3.210585] (-) TimerEvent: {}
+[3.310952] (-) TimerEvent: {}
+[3.411301] (-) TimerEvent: {}
+[3.511672] (-) TimerEvent: {}
+[3.611979] (-) TimerEvent: {}
+[3.712297] (-) TimerEvent: {}
+[3.812668] (-) TimerEvent: {}
+[3.913021] (-) TimerEvent: {}
+[4.013323] (-) TimerEvent: {}
+[4.113650] (-) TimerEvent: {}
+[4.214057] (-) TimerEvent: {}
+[4.314568] (-) TimerEvent: {}
+[4.415049] (-) TimerEvent: {}
+[4.515488] (-) TimerEvent: {}
+[4.615774] (-) TimerEvent: {}
+[4.716084] (-) TimerEvent: {}
+[4.816715] (-) TimerEvent: {}
+[4.917277] (-) TimerEvent: {}
+[5.017711] (-) TimerEvent: {}
+[5.118152] (-) TimerEvent: {}
+[5.218603] (-) TimerEvent: {}
+[5.318960] (-) TimerEvent: {}
+[5.419303] (-) TimerEvent: {}
+[5.519670] (-) TimerEvent: {}
+[5.620062] (-) TimerEvent: {}
+[5.720507] (-) TimerEvent: {}
+[5.820954] (-) TimerEvent: {}
+[5.921298] (-) TimerEvent: {}
+[6.021609] (-) TimerEvent: {}
+[6.122046] (-) TimerEvent: {}
+[6.222416] (-) TimerEvent: {}
+[6.322736] (-) TimerEvent: {}
+[6.423231] (-) TimerEvent: {}
+[6.509203] (system_monitor) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking CXX executable subscriber_gui_node\x1b[0m\n'}
+[6.523338] (-) TimerEvent: {}
+[6.623768] (-) TimerEvent: {}
+[6.724158] (-) TimerEvent: {}
+[6.824486] (-) TimerEvent: {}
+[6.924832] (-) TimerEvent: {}
+[7.025174] (-) TimerEvent: {}
+[7.125555] (-) TimerEvent: {}
+[7.174523] (system_monitor) StdoutLine: {'line': b'[100%] Built target subscriber_gui_node\n'}
+[7.181813] (system_monitor) CommandEnded: {'returncode': 0}
+[7.183197] (system_monitor) JobProgress: {'identifier': 'system_monitor', 'progress': 'install'}
+[7.188879] (system_monitor) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/paul/ros/ros2_ws/build/system_monitor'], 'cwd': '/home/paul/ros/ros2_ws/build/system_monitor', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890'), ('no_proxy', '172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,192.168.*,127.*,localhost,<local>'), ('USER', 'paul'), ('GIT_ASKPASS', '/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/paul/ros/ros2_ws/install/system_monitor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/paul'), ('OLDPWD', '/home/paul/ros'), ('TERM_PROGRAM_VERSION', '1.111.0'), ('NO_PROXY', '172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,192.168.*,127.*,localhost,<local>'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-957c904e-40ad-491d-81fa-f059c2c2bcbd.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/paul/.vscode-server/extensions/ms-python.debugpy-2025.18.0/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('WINDOWS_IP', '10.255.255.254'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/paul/ros/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'paul'), ('NAME', 'Code'), ('WSL_INTEROP', '/run/WSL/527_interop'), ('http_proxy', 'http://127.0.0.1:7890'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_SSE_PORT', '47045'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/paul/.npm-global/bin:/home/paul/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/paul/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/bin/remote-cli:/home/paul/.npm-global/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.3.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Users/deng/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/libnvvp:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Recovery/OEM/Backup/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2024.1.1/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/a/mingw64/bin:/mnt/a/cmake/bin:/mnt/c/Users/deng/AppData/Local/Programs/cursor/resources/app/bin:/mnt/a/anaconda:/mnt/a/anaconda/Scripts:/mnt/a/anaconda/Library/bin:/mnt/a/SDL2-devel-2.26.5-VC/SDL2-2.26.5/lib/x64:/mnt/a/Qt/6.9.2/mingw_64/bin:/mnt/a/jdk21/bin:/mnt/a/Git/cmd:/mnt/a/cursor/resources/app/bin:/mnt/a/MySQL/Server/bin:/mnt/a/Docker/resources/bin:/mnt/a/Maven/apache-maven-3.9.12-bin/apache-maven-3.9.12/bin:/mnt/a/MySQL/Shell/bin/:/mnt/c/Users/deng/scoop/shims:/mnt/a/python/Scripts/:/mnt/a/python/:/mnt/c/Users/deng/AppData/Local/Microsoft/WindowsApps:/mnt/a/PyCharm Community Edition 2024.3/bin:/mnt/e/min/MinGW/bin:/mnt/c/Users/deng/AppData/Local/Programs/Ollama:/mnt/a/IntelliJ IDEA Community Edition 2024.3.3/bin:/mnt/a/SDL2-devel-2.26.5-VC/SDL2-2.26.5/lib/x64:/mnt/a/CLion 2025.1.3/bin:/mnt/a/vscode/Microsoft VS Code/bin:/snap/bin:/home/paul/.vscode-server/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/paul/.vscode-server/extensions/ms-python.debugpy-2025.18.0/.noConfigDebugAdapterEndpoints/endpoint-37494a1f08c8b1ac.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/home/paul/.vscode-server/data/User/workspaceStorage/462f2ccda11cd7e1cf36b6e791a17c12/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-36c8077588.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/paul/ros/ros2_ws/install/system_monitor:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/paul/ros/ros2_ws/build/system_monitor'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/paul/ros/ros2_ws/install/system_monitor:/opt/ros/humble'), ('WSLENV', 'ELECTRON_RUN_AS_NODE/w:')]), 'shell': False}
+[7.194103] (system_monitor) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.195021] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/ament_index/resource_index/rosidl_interfaces/system_monitor\n'}
+[7.195193] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor\n'}
+[7.195235] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg\n'}
+[7.195276] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/system_info.h\n'}
+[7.195303] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_generator_c__visibility_control.h\n'}
+[7.195330] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail\n'}
+[7.195360] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__type_support.h\n'}
+[7.195405] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__functions.h\n'}
+[7.195454] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__struct.h\n'}
+[7.195496] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__functions.c\n'}
+[7.195522] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/library_path.sh\n'}
+[7.195606] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/library_path.dsv\n'}
+[7.195755] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_generator_c.so\n'}
+[7.195912] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor\n'}
+[7.195945] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg\n'}
+[7.195974] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[7.196090] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail\n'}
+[7.196147] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__rosidl_typesupport_fastrtps_c.h\n'}
+[7.196177] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_fastrtps_c.so\n'}
+[7.196203] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor\n'}
+[7.196228] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg\n'}
+[7.196290] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[7.196327] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/system_info.hpp\n'}
+[7.196511] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail\n'}
+[7.196552] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__traits.hpp\n'}
+[7.196616] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__type_support.hpp\n'}
+[7.196652] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__struct.hpp\n'}
+[7.196680] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__builder.hpp\n'}
+[7.196737] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor\n'}
+[7.196819] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg\n'}
+[7.196905] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[7.196938] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail\n'}
+[7.196965] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/dds_fastrtps\n'}
+[7.196992] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[7.197167] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_fastrtps_cpp.so\n'}
+[7.197275] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor\n'}
+[7.197310] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg\n'}
+[7.197336] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[7.197364] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail\n'}
+[7.197390] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__type_support.c\n'}
+[7.197416] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__rosidl_typesupport_introspection_c.h\n'}
+[7.197441] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_introspection_c.so\n'}
+[7.197466] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_c.so\n'}
+[7.197490] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor\n'}
+[7.197513] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg\n'}
+[7.197542] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail\n'}
+[7.197565] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__type_support.cpp\n'}
+[7.197588] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[7.197610] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_introspection_cpp.so\n'}
+[7.197634] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_cpp.so\n'}
+[7.197656] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/pythonpath.sh\n'}
+[7.197681] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/pythonpath.dsv\n'}
+[7.197764] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info\n'}
+[7.197846] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[7.197957] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[7.198056] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[7.198785] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[7.198924] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor\n'}
+[7.199002] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.199084] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/__init__.py\n'}
+[7.199207] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.199290] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/_system_monitor_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[7.199440] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/_system_monitor_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[7.199486] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg\n'}
+[7.199514] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg/__init__.py\n'}
+[7.199540] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg/_system_info_s.c\n'}
+[7.199571] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg/_system_info.py\n'}
+[7.199600] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.199627] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/_system_monitor_s.ep.rosidl_typesupport_c.c\n'}
+[7.199650] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/libsystem_monitor__rosidl_generator_py.so\n'}
+[7.219857] (system_monitor) StdoutLine: {'line': b"Listing '/home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor'...\n"}
+[7.220010] (system_monitor) StdoutLine: {'line': b"Listing '/home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg'...\n"}
+[7.222606] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.222760] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.222892] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[7.223040] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_generator_py.so\n'}
+[7.223118] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/msg/SystemInfo.idl\n'}
+[7.223249] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/msg/SystemInfo.msg\n'}
+[7.223288] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/system_monitor/publisher_node\n'}
+[7.223405] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/lib/system_monitor/subscriber_gui_node\n'}
+[7.225288] (system_monitor) StdoutLine: {'line': b'-- Set runtime path of "/home/paul/ros/ros2_ws/install/system_monitor/lib/system_monitor/subscriber_gui_node" to ""\n'}
+[7.225440] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/ament_index/resource_index/package_run_dependencies/system_monitor\n'}
+[7.225622] (-) TimerEvent: {}
+[7.225823] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/ament_index/resource_index/parent_prefix_path/system_monitor\n'}
+[7.226184] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/ament_prefix_path.sh\n'}
+[7.226325] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/ament_prefix_path.dsv\n'}
+[7.226500] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/path.sh\n'}
+[7.226572] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/path.dsv\n'}
+[7.226992] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/local_setup.bash\n'}
+[7.227068] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/local_setup.sh\n'}
+[7.227315] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/local_setup.zsh\n'}
+[7.227536] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/local_setup.dsv\n'}
+[7.227603] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/package.dsv\n'}
+[7.227845] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/ament_index/resource_index/packages/system_monitor\n'}
+[7.228097] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_cExport.cmake\n'}
+[7.228240] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_cExport-noconfig.cmake\n'}
+[7.228540] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[7.228643] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[7.228761] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_cppExport.cmake\n'}
+[7.229049] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[7.229127] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[7.229258] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_introspection_cExport.cmake\n'}
+[7.229300] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[7.229440] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_cExport.cmake\n'}
+[7.229498] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[7.229621] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[7.229684] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[7.229829] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_cppExport.cmake\n'}
+[7.230114] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[7.230712] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_pyExport.cmake\n'}
+[7.230909] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_pyExport-noconfig.cmake\n'}
+[7.231471] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/rosidl_cmake-extras.cmake\n'}
+[7.231528] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[7.231563] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[7.231815] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[7.231869] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[7.231934] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[7.232016] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[7.232463] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitorConfig.cmake\n'}
+[7.232532] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitorConfig-version.cmake\n'}
+[7.232564] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/package.xml\n'}
+[7.234460] (system_monitor) CommandEnded: {'returncode': 0}
+[7.252154] (system_monitor) JobEnded: {'identifier': 'system_monitor', 'rc': 0}
+[7.252990] (-) EventReactorShutdown: {}

@@ -1,0 +1,574 @@
+[0.000000] (-) TimerEvent: {}
+[0.000579] (system_monitor) JobQueued: {'identifier': 'system_monitor', 'dependencies': OrderedDict()}
+[0.000636] (system_monitor) JobStarted: {'identifier': 'system_monitor'}
+[0.005425] (system_monitor) JobProgress: {'identifier': 'system_monitor', 'progress': 'cmake'}
+[0.005860] (system_monitor) JobProgress: {'identifier': 'system_monitor', 'progress': 'build'}
+[0.006488] (system_monitor) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/paul/ros/ros2_ws/build/system_monitor', '--', '-j20', '-l20'], 'cwd': '/home/paul/ros/ros2_ws/build/system_monitor', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890'), ('no_proxy', '172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,192.168.*,127.*,localhost,<local>'), ('USER', 'paul'), ('GIT_ASKPASS', '/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/paul/ros/ros2_ws/install/system_monitor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/paul'), ('OLDPWD', '/home/paul/ros'), ('TERM_PROGRAM_VERSION', '1.111.0'), ('NO_PROXY', '172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,192.168.*,127.*,localhost,<local>'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-957c904e-40ad-491d-81fa-f059c2c2bcbd.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/paul/.vscode-server/extensions/ms-python.debugpy-2025.18.0/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('WINDOWS_IP', '10.255.255.254'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/paul/ros/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'paul'), ('NAME', 'Code'), ('WSL_INTEROP', '/run/WSL/527_interop'), ('http_proxy', 'http://127.0.0.1:7890'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_SSE_PORT', '47045'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/paul/.npm-global/bin:/home/paul/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/paul/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/bin/remote-cli:/home/paul/.npm-global/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.3.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Users/deng/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/libnvvp:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Recovery/OEM/Backup/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2024.1.1/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/a/mingw64/bin:/mnt/a/cmake/bin:/mnt/c/Users/deng/AppData/Local/Programs/cursor/resources/app/bin:/mnt/a/anaconda:/mnt/a/anaconda/Scripts:/mnt/a/anaconda/Library/bin:/mnt/a/SDL2-devel-2.26.5-VC/SDL2-2.26.5/lib/x64:/mnt/a/Qt/6.9.2/mingw_64/bin:/mnt/a/jdk21/bin:/mnt/a/Git/cmd:/mnt/a/cursor/resources/app/bin:/mnt/a/MySQL/Server/bin:/mnt/a/Docker/resources/bin:/mnt/a/Maven/apache-maven-3.9.12-bin/apache-maven-3.9.12/bin:/mnt/a/MySQL/Shell/bin/:/mnt/c/Users/deng/scoop/shims:/mnt/a/python/Scripts/:/mnt/a/python/:/mnt/c/Users/deng/AppData/Local/Microsoft/WindowsApps:/mnt/a/PyCharm Community Edition 2024.3/bin:/mnt/e/min/MinGW/bin:/mnt/c/Users/deng/AppData/Local/Programs/Ollama:/mnt/a/IntelliJ IDEA Community Edition 2024.3.3/bin:/mnt/a/SDL2-devel-2.26.5-VC/SDL2-2.26.5/lib/x64:/mnt/a/CLion 2025.1.3/bin:/mnt/a/vscode/Microsoft VS Code/bin:/snap/bin:/home/paul/.vscode-server/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/paul/.vscode-server/extensions/ms-python.debugpy-2025.18.0/.noConfigDebugAdapterEndpoints/endpoint-37494a1f08c8b1ac.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/home/paul/.vscode-server/data/User/workspaceStorage/462f2ccda11cd7e1cf36b6e791a17c12/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-36c8077588.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/paul/ros/ros2_ws/install/system_monitor:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/paul/ros/ros2_ws/build/system_monitor'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/paul/ros/ros2_ws/install/system_monitor:/opt/ros/humble'), ('WSLENV', 'ELECTRON_RUN_AS_NODE/w:')]), 'shell': False}
+[0.024082] (system_monitor) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099528] (-) TimerEvent: {}
+[0.100079] (system_monitor) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.199696] (-) TimerEvent: {}
+[0.270965] (system_monitor) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.272392] (system_monitor) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.275700] (system_monitor) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.281679] (system_monitor) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.289129] (system_monitor) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.299883] (-) TimerEvent: {}
+[0.308478] (system_monitor) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.309186] (system_monitor) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.400015] (-) TimerEvent: {}
+[0.500312] (-) TimerEvent: {}
+[0.600593] (-) TimerEvent: {}
+[0.700973] (-) TimerEvent: {}
+[0.801267] (-) TimerEvent: {}
+[0.901673] (-) TimerEvent: {}
+[1.002121] (-) TimerEvent: {}
+[1.102509] (-) TimerEvent: {}
+[1.202782] (-) TimerEvent: {}
+[1.303066] (-) TimerEvent: {}
+[1.403346] (-) TimerEvent: {}
+[1.503731] (-) TimerEvent: {}
+[1.604036] (-) TimerEvent: {}
+[1.704318] (-) TimerEvent: {}
+[1.804695] (-) TimerEvent: {}
+[1.904969] (-) TimerEvent: {}
+[2.005267] (-) TimerEvent: {}
+[2.105641] (-) TimerEvent: {}
+[2.205979] (-) TimerEvent: {}
+[2.306270] (-) TimerEvent: {}
+[2.406675] (-) TimerEvent: {}
+[2.507093] (-) TimerEvent: {}
+[2.607402] (-) TimerEvent: {}
+[2.707692] (-) TimerEvent: {}
+[2.807983] (-) TimerEvent: {}
+[2.908273] (-) TimerEvent: {}
+[3.008558] (-) TimerEvent: {}
+[3.108844] (-) TimerEvent: {}
+[3.209135] (-) TimerEvent: {}
+[3.309624] (-) TimerEvent: {}
+[3.409929] (-) TimerEvent: {}
+[3.510336] (-) TimerEvent: {}
+[3.610648] (-) TimerEvent: {}
+[3.710956] (-) TimerEvent: {}
+[3.811246] (-) TimerEvent: {}
+[3.911593] (-) TimerEvent: {}
+[4.011879] (-) TimerEvent: {}
+[4.112260] (-) TimerEvent: {}
+[4.212549] (-) TimerEvent: {}
+[4.312954] (-) TimerEvent: {}
+[4.413281] (-) TimerEvent: {}
+[4.513669] (-) TimerEvent: {}
+[4.613996] (-) TimerEvent: {}
+[4.714390] (-) TimerEvent: {}
+[4.814785] (-) TimerEvent: {}
+[4.915096] (-) TimerEvent: {}
+[5.015384] (-) TimerEvent: {}
+[5.115709] (-) TimerEvent: {}
+[5.216029] (-) TimerEvent: {}
+[5.316320] (-) TimerEvent: {}
+[5.416617] (-) TimerEvent: {}
+[5.516958] (-) TimerEvent: {}
+[5.617245] (-) TimerEvent: {}
+[5.717549] (-) TimerEvent: {}
+[5.817851] (-) TimerEvent: {}
+[5.918242] (-) TimerEvent: {}
+[6.018678] (-) TimerEvent: {}
+[6.119078] (-) TimerEvent: {}
+[6.219385] (-) TimerEvent: {}
+[6.265143] (system_monitor) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[6.291986] (system_monitor) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[6.319500] (-) TimerEvent: {}
+[6.419880] (-) TimerEvent: {}
+[6.520167] (-) TimerEvent: {}
+[6.539046] (system_monitor) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[6.620391] (-) TimerEvent: {}
+[6.720809] (-) TimerEvent: {}
+[6.721656] (system_monitor) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.792518] (system_monitor) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.806403] (system_monitor) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[6.820341] (system_monitor) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[6.820479] (system_monitor) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[6.820517] (system_monitor) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[6.821007] (-) TimerEvent: {}
+[6.827954] (system_monitor) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[6.833620] (system_monitor) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[6.833981] (system_monitor) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[6.834294] (system_monitor) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[6.834353] (system_monitor) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[6.834698] (system_monitor) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[6.834752] (system_monitor) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[6.835133] (system_monitor) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[6.835450] (system_monitor) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[6.835508] (system_monitor) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[6.835664] (system_monitor) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[6.836647] (system_monitor) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.847954] (system_monitor) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) in CMakeLists.txt:\n'}
+[6.848103] (system_monitor) StderrLine: {'line': b'  Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.\n'}
+[6.848139] (system_monitor) StderrLine: {'line': b'  Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy\n'}
+[6.848164] (system_monitor) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[6.848199] (system_monitor) StderrLine: {'line': b'\n'}
+[6.848222] (system_monitor) StderrLine: {'line': b'  For compatibility, CMake is excluding the GENERATED source file(s):\n'}
+[6.848279] (system_monitor) StderrLine: {'line': b'\n'}
+[6.848360] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_c/system_monitor/msg/system_info.h"\n'}
+[6.848672] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_c/system_monitor/msg/detail/system_info__functions.h"\n'}
+[6.848723] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_c/system_monitor/msg/detail/system_info__struct.h"\n'}
+[6.848750] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_c/system_monitor/msg/detail/system_info__type_support.h"\n'}
+[6.848780] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_c/system_monitor/msg/detail/system_info__functions.c"\n'}
+[6.848803] (system_monitor) StderrLine: {'line': b'\n'}
+[6.848826] (system_monitor) StderrLine: {'line': b'  from processing by AUTOMOC and AUTOUIC.  If any of the files should be\n'}
+[6.848849] (system_monitor) StderrLine: {'line': b'  processed, set CMP0071 to NEW.  If any of the files should not be\n'}
+[6.849249] (system_monitor) StderrLine: {'line': b'  processed, explicitly exclude them by setting the source file property\n'}
+[6.849307] (system_monitor) StderrLine: {'line': b'  SKIP_AUTOGEN:\n'}
+[6.849336] (system_monitor) StderrLine: {'line': b'\n'}
+[6.849361] (system_monitor) StderrLine: {'line': b'    set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)\n'}
+[6.849385] (system_monitor) StderrLine: {'line': b'\n'}
+[6.849408] (system_monitor) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.849439] (system_monitor) StderrLine: {'line': b'\x1b[0m\n'}
+[6.849463] (system_monitor) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) in CMakeLists.txt:\n'}
+[6.849544] (system_monitor) StderrLine: {'line': b'  Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.\n'}
+[6.849629] (system_monitor) StderrLine: {'line': b'  Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy\n'}
+[6.849715] (system_monitor) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[6.849796] (system_monitor) StderrLine: {'line': b'\n'}
+[6.849867] (system_monitor) StderrLine: {'line': b'  For compatibility, CMake is excluding the GENERATED source file(s):\n'}
+[6.849913] (system_monitor) StderrLine: {'line': b'\n'}
+[6.849940] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_fastrtps_c/system_monitor/msg/detail/system_info__rosidl_typesupport_fastrtps_c.h"\n'}
+[6.850150] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_fastrtps_c/system_monitor/msg/detail/system_info__type_support_c.cpp"\n'}
+[6.850183] (system_monitor) StderrLine: {'line': b'\n'}
+[6.850208] (system_monitor) StderrLine: {'line': b'  from processing by AUTOMOC and AUTOUIC.  If any of the files should be\n'}
+[6.850237] (system_monitor) StderrLine: {'line': b'  processed, set CMP0071 to NEW.  If any of the files should not be\n'}
+[6.850262] (system_monitor) StderrLine: {'line': b'  processed, explicitly exclude them by setting the source file property\n'}
+[6.850284] (system_monitor) StderrLine: {'line': b'  SKIP_AUTOGEN:\n'}
+[6.850305] (system_monitor) StderrLine: {'line': b'\n'}
+[6.850334] (system_monitor) StderrLine: {'line': b'    set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)\n'}
+[6.850356] (system_monitor) StderrLine: {'line': b'\n'}
+[6.850399] (system_monitor) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.850436] (system_monitor) StderrLine: {'line': b'\x1b[0m\n'}
+[6.850547] (system_monitor) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) in CMakeLists.txt:\n'}
+[6.850592] (system_monitor) StderrLine: {'line': b'  Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.\n'}
+[6.850619] (system_monitor) StderrLine: {'line': b'  Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy\n'}
+[6.850755] (system_monitor) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[6.850783] (system_monitor) StderrLine: {'line': b'\n'}
+[6.850809] (system_monitor) StderrLine: {'line': b'  For compatibility, CMake is excluding the GENERATED source file(s):\n'}
+[6.850834] (system_monitor) StderrLine: {'line': b'\n'}
+[6.850858] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_fastrtps_cpp/system_monitor/msg/detail/dds_fastrtps/system_info__type_support.cpp"\n'}
+[6.850882] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_fastrtps_cpp/system_monitor/msg/detail/system_info__rosidl_typesupport_fastrtps_cpp.hpp"\n'}
+[6.850907] (system_monitor) StderrLine: {'line': b'\n'}
+[6.850929] (system_monitor) StderrLine: {'line': b'  from processing by AUTOMOC and AUTOUIC.  If any of the files should be\n'}
+[6.850950] (system_monitor) StderrLine: {'line': b'  processed, set CMP0071 to NEW.  If any of the files should not be\n'}
+[6.850973] (system_monitor) StderrLine: {'line': b'  processed, explicitly exclude them by setting the source file property\n'}
+[6.850995] (system_monitor) StderrLine: {'line': b'  SKIP_AUTOGEN:\n'}
+[6.851017] (system_monitor) StderrLine: {'line': b'\n'}
+[6.851038] (system_monitor) StderrLine: {'line': b'    set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)\n'}
+[6.851059] (system_monitor) StderrLine: {'line': b'\n'}
+[6.851081] (system_monitor) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.851103] (system_monitor) StderrLine: {'line': b'\x1b[0m\n'}
+[6.851124] (system_monitor) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) in CMakeLists.txt:\n'}
+[6.851148] (system_monitor) StderrLine: {'line': b'  Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.\n'}
+[6.851171] (system_monitor) StderrLine: {'line': b'  Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy\n'}
+[6.851193] (system_monitor) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[6.851215] (system_monitor) StderrLine: {'line': b'\n'}
+[6.851235] (system_monitor) StderrLine: {'line': b'  For compatibility, CMake is excluding the GENERATED source file(s):\n'}
+[6.851256] (system_monitor) StderrLine: {'line': b'\n'}
+[6.851277] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_introspection_c/system_monitor/msg/detail/system_info__rosidl_typesupport_introspection_c.h"\n'}
+[6.851298] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_introspection_c/system_monitor/msg/detail/system_info__type_support.c"\n'}
+[6.851319] (system_monitor) StderrLine: {'line': b'\n'}
+[6.851340] (system_monitor) StderrLine: {'line': b'  from processing by AUTOMOC and AUTOUIC.  If any of the files should be\n'}
+[6.851362] (system_monitor) StderrLine: {'line': b'  processed, set CMP0071 to NEW.  If any of the files should not be\n'}
+[6.851382] (system_monitor) StderrLine: {'line': b'  processed, explicitly exclude them by setting the source file property\n'}
+[6.851404] (system_monitor) StderrLine: {'line': b'  SKIP_AUTOGEN:\n'}
+[6.851424] (system_monitor) StderrLine: {'line': b'\n'}
+[6.851445] (system_monitor) StderrLine: {'line': b'    set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)\n'}
+[6.851465] (system_monitor) StderrLine: {'line': b'\n'}
+[6.851487] (system_monitor) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.851507] (system_monitor) StderrLine: {'line': b'\x1b[0m\n'}
+[6.851528] (system_monitor) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) in CMakeLists.txt:\n'}
+[6.851549] (system_monitor) StderrLine: {'line': b'  Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.\n'}
+[6.851570] (system_monitor) StderrLine: {'line': b'  Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy\n'}
+[6.851591] (system_monitor) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[6.851613] (system_monitor) StderrLine: {'line': b'\n'}
+[6.851633] (system_monitor) StderrLine: {'line': b'  For compatibility, CMake is excluding the GENERATED source file(s):\n'}
+[6.851654] (system_monitor) StderrLine: {'line': b'\n'}
+[6.851675] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_c/system_monitor/msg/system_info__type_support.cpp"\n'}
+[6.851695] (system_monitor) StderrLine: {'line': b'\n'}
+[6.851717] (system_monitor) StderrLine: {'line': b'  from processing by AUTOMOC and AUTOUIC.  If any of the files should be\n'}
+[6.851740] (system_monitor) StderrLine: {'line': b'  processed, set CMP0071 to NEW.  If any of the files should not be\n'}
+[6.851762] (system_monitor) StderrLine: {'line': b'  processed, explicitly exclude them by setting the source file property\n'}
+[6.851782] (system_monitor) StderrLine: {'line': b'  SKIP_AUTOGEN:\n'}
+[6.851804] (system_monitor) StderrLine: {'line': b'\n'}
+[6.851826] (system_monitor) StderrLine: {'line': b'    set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)\n'}
+[6.851851] (system_monitor) StderrLine: {'line': b'\n'}
+[6.851874] (system_monitor) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.851895] (system_monitor) StderrLine: {'line': b'\x1b[0m\n'}
+[6.851916] (system_monitor) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) in CMakeLists.txt:\n'}
+[6.851937] (system_monitor) StderrLine: {'line': b'  Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.\n'}
+[6.851958] (system_monitor) StderrLine: {'line': b'  Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy\n'}
+[6.851981] (system_monitor) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[6.852003] (system_monitor) StderrLine: {'line': b'\n'}
+[6.852024] (system_monitor) StderrLine: {'line': b'  For compatibility, CMake is excluding the GENERATED source file(s):\n'}
+[6.852045] (system_monitor) StderrLine: {'line': b'\n'}
+[6.852066] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_introspection_cpp/system_monitor/msg/detail/system_info__rosidl_typesupport_introspection_cpp.hpp"\n'}
+[6.852088] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_introspection_cpp/system_monitor/msg/detail/system_info__type_support.cpp"\n'}
+[6.852110] (system_monitor) StderrLine: {'line': b'\n'}
+[6.852130] (system_monitor) StderrLine: {'line': b'  from processing by AUTOMOC and AUTOUIC.  If any of the files should be\n'}
+[6.852151] (system_monitor) StderrLine: {'line': b'  processed, set CMP0071 to NEW.  If any of the files should not be\n'}
+[6.852172] (system_monitor) StderrLine: {'line': b'  processed, explicitly exclude them by setting the source file property\n'}
+[6.852192] (system_monitor) StderrLine: {'line': b'  SKIP_AUTOGEN:\n'}
+[6.852212] (system_monitor) StderrLine: {'line': b'\n'}
+[6.852233] (system_monitor) StderrLine: {'line': b'    set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)\n'}
+[6.852255] (system_monitor) StderrLine: {'line': b'\n'}
+[6.852277] (system_monitor) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.852299] (system_monitor) StderrLine: {'line': b'\x1b[0m\n'}
+[6.852319] (system_monitor) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) in CMakeLists.txt:\n'}
+[6.852340] (system_monitor) StderrLine: {'line': b'  Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.\n'}
+[6.852361] (system_monitor) StderrLine: {'line': b'  Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy\n'}
+[6.852381] (system_monitor) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[6.852402] (system_monitor) StderrLine: {'line': b'\n'}
+[6.852422] (system_monitor) StderrLine: {'line': b'  For compatibility, CMake is excluding the GENERATED source file(s):\n'}
+[6.852442] (system_monitor) StderrLine: {'line': b'\n'}
+[6.852462] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_cpp/system_monitor/msg/system_info__type_support.cpp"\n'}
+[6.852505] (system_monitor) StderrLine: {'line': b'\n'}
+[6.852529] (system_monitor) StderrLine: {'line': b'  from processing by AUTOMOC and AUTOUIC.  If any of the files should be\n'}
+[6.852553] (system_monitor) StderrLine: {'line': b'  processed, set CMP0071 to NEW.  If any of the files should not be\n'}
+[6.852575] (system_monitor) StderrLine: {'line': b'  processed, explicitly exclude them by setting the source file property\n'}
+[6.852597] (system_monitor) StderrLine: {'line': b'  SKIP_AUTOGEN:\n'}
+[6.852619] (system_monitor) StderrLine: {'line': b'\n'}
+[6.852641] (system_monitor) StderrLine: {'line': b'    set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)\n'}
+[6.852663] (system_monitor) StderrLine: {'line': b'\n'}
+[6.852684] (system_monitor) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.852705] (system_monitor) StderrLine: {'line': b'\x1b[0m\n'}
+[6.852727] (system_monitor) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) in CMakeLists.txt:\n'}
+[6.852748] (system_monitor) StderrLine: {'line': b'  Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.\n'}
+[6.852769] (system_monitor) StderrLine: {'line': b'  Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy\n'}
+[6.852790] (system_monitor) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[6.852812] (system_monitor) StderrLine: {'line': b'\n'}
+[6.852835] (system_monitor) StderrLine: {'line': b'  For compatibility, CMake is excluding the GENERATED source file(s):\n'}
+[6.852856] (system_monitor) StderrLine: {'line': b'\n'}
+[6.852877] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_py/system_monitor/msg/_system_info_s.c"\n'}
+[6.852898] (system_monitor) StderrLine: {'line': b'\n'}
+[6.852920] (system_monitor) StderrLine: {'line': b'  from processing by AUTOMOC and AUTOUIC.  If any of the files should be\n'}
+[6.852941] (system_monitor) StderrLine: {'line': b'  processed, set CMP0071 to NEW.  If any of the files should not be\n'}
+[6.852962] (system_monitor) StderrLine: {'line': b'  processed, explicitly exclude them by setting the source file property\n'}
+[6.852982] (system_monitor) StderrLine: {'line': b'  SKIP_AUTOGEN:\n'}
+[6.853002] (system_monitor) StderrLine: {'line': b'\n'}
+[6.853023] (system_monitor) StderrLine: {'line': b'    set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)\n'}
+[6.853044] (system_monitor) StderrLine: {'line': b'\n'}
+[6.853064] (system_monitor) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.853085] (system_monitor) StderrLine: {'line': b'\x1b[0m\n'}
+[6.853106] (system_monitor) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) in CMakeLists.txt:\n'}
+[6.853127] (system_monitor) StderrLine: {'line': b'  Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.\n'}
+[6.853147] (system_monitor) StderrLine: {'line': b'  Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy\n'}
+[6.853167] (system_monitor) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[6.853188] (system_monitor) StderrLine: {'line': b'\n'}
+[6.853208] (system_monitor) StderrLine: {'line': b'  For compatibility, CMake is excluding the GENERATED source file(s):\n'}
+[6.853229] (system_monitor) StderrLine: {'line': b'\n'}
+[6.853250] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_py/system_monitor/_system_monitor_s.ep.rosidl_typesupport_fastrtps_c.c"\n'}
+[6.853271] (system_monitor) StderrLine: {'line': b'\n'}
+[6.853291] (system_monitor) StderrLine: {'line': b'  from processing by AUTOMOC and AUTOUIC.  If any of the files should be\n'}
+[6.853314] (system_monitor) StderrLine: {'line': b'  processed, set CMP0071 to NEW.  If any of the files should not be\n'}
+[6.853335] (system_monitor) StderrLine: {'line': b'  processed, explicitly exclude them by setting the source file property\n'}
+[6.853357] (system_monitor) StderrLine: {'line': b'  SKIP_AUTOGEN:\n'}
+[6.853380] (system_monitor) StderrLine: {'line': b'\n'}
+[6.853403] (system_monitor) StderrLine: {'line': b'    set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)\n'}
+[6.853425] (system_monitor) StderrLine: {'line': b'\n'}
+[6.853449] (system_monitor) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.853471] (system_monitor) StderrLine: {'line': b'\x1b[0m\n'}
+[6.853523] (system_monitor) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) in CMakeLists.txt:\n'}
+[6.853551] (system_monitor) StderrLine: {'line': b'  Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.\n'}
+[6.853576] (system_monitor) StderrLine: {'line': b'  Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy\n'}
+[6.853600] (system_monitor) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[6.853624] (system_monitor) StderrLine: {'line': b'\n'}
+[6.853648] (system_monitor) StderrLine: {'line': b'  For compatibility, CMake is excluding the GENERATED source file(s):\n'}
+[6.853671] (system_monitor) StderrLine: {'line': b'\n'}
+[6.853694] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_py/system_monitor/_system_monitor_s.ep.rosidl_typesupport_introspection_c.c"\n'}
+[6.853717] (system_monitor) StderrLine: {'line': b'\n'}
+[6.853739] (system_monitor) StderrLine: {'line': b'  from processing by AUTOMOC and AUTOUIC.  If any of the files should be\n'}
+[6.853763] (system_monitor) StderrLine: {'line': b'  processed, set CMP0071 to NEW.  If any of the files should not be\n'}
+[6.853786] (system_monitor) StderrLine: {'line': b'  processed, explicitly exclude them by setting the source file property\n'}
+[6.853808] (system_monitor) StderrLine: {'line': b'  SKIP_AUTOGEN:\n'}
+[6.853833] (system_monitor) StderrLine: {'line': b'\n'}
+[6.853854] (system_monitor) StderrLine: {'line': b'    set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)\n'}
+[6.853875] (system_monitor) StderrLine: {'line': b'\n'}
+[6.853896] (system_monitor) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.853918] (system_monitor) StderrLine: {'line': b'\x1b[0m\n'}
+[6.853940] (system_monitor) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) in CMakeLists.txt:\n'}
+[6.853961] (system_monitor) StderrLine: {'line': b'  Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.\n'}
+[6.853983] (system_monitor) StderrLine: {'line': b'  Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy\n'}
+[6.854005] (system_monitor) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[6.854027] (system_monitor) StderrLine: {'line': b'\n'}
+[6.854048] (system_monitor) StderrLine: {'line': b'  For compatibility, CMake is excluding the GENERATED source file(s):\n'}
+[6.854069] (system_monitor) StderrLine: {'line': b'\n'}
+[6.854091] (system_monitor) StderrLine: {'line': b'    "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_py/system_monitor/_system_monitor_s.ep.rosidl_typesupport_c.c"\n'}
+[6.854114] (system_monitor) StderrLine: {'line': b'\n'}
+[6.854136] (system_monitor) StderrLine: {'line': b'  from processing by AUTOMOC and AUTOUIC.  If any of the files should be\n'}
+[6.854157] (system_monitor) StderrLine: {'line': b'  processed, set CMP0071 to NEW.  If any of the files should not be\n'}
+[6.854179] (system_monitor) StderrLine: {'line': b'  processed, explicitly exclude them by setting the source file property\n'}
+[6.854201] (system_monitor) StderrLine: {'line': b'  SKIP_AUTOGEN:\n'}
+[6.854223] (system_monitor) StderrLine: {'line': b'\n'}
+[6.854246] (system_monitor) StderrLine: {'line': b'    set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)\n'}
+[6.854268] (system_monitor) StderrLine: {'line': b'\n'}
+[6.854289] (system_monitor) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.854312] (system_monitor) StderrLine: {'line': b'\x1b[0m\n'}
+[6.881748] (system_monitor) StdoutLine: {'line': b'-- Generating done\n'}
+[6.892615] (system_monitor) StdoutLine: {'line': b'-- Build files have been written to: /home/paul/ros/ros2_ws/build/system_monitor\n'}
+[6.917893] (system_monitor) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_generator_c\x1b[0m\n'}
+[6.918071] (system_monitor) StdoutLine: {'line': b'[  3%] Built target system_monitor__cpp\n'}
+[6.921184] (-) TimerEvent: {}
+[6.923786] (system_monitor) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_copy_system_monitor\n'}
+[6.930468] (system_monitor) StdoutLine: {'line': b'[  3%] Built target system_monitor__rosidl_generator_c_autogen\n'}
+[6.930753] (system_monitor) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[6.931711] (system_monitor) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_cpp\x1b[0m\n'}
+[6.931788] (system_monitor) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[6.936782] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_generator_c\x1b[0m\n'}
+[6.943798] (system_monitor) StdoutLine: {'line': b'[  8%] Built target system_monitor__rosidl_typesupport_fastrtps_cpp_autogen\n'}
+[6.944234] (system_monitor) StdoutLine: {'line': b'[  8%] Built target system_monitor__rosidl_typesupport_cpp_autogen\n'}
+[6.945005] (system_monitor) StdoutLine: {'line': b'[  8%] Built target system_monitor__rosidl_typesupport_introspection_cpp_autogen\n'}
+[6.945356] (system_monitor) StdoutLine: {'line': b'[ 14%] Built target system_monitor__rosidl_generator_c\n'}
+[6.950640] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[6.951313] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[6.952102] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_cpp\x1b[0m\n'}
+[6.958098] (system_monitor) StdoutLine: {'line': b'[ 16%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[6.958646] (system_monitor) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_c\x1b[0m\n'}
+[6.960338] (system_monitor) StdoutLine: {'line': b'[ 24%] Built target system_monitor__rosidl_typesupport_introspection_cpp\n'}
+[6.961536] (system_monitor) StdoutLine: {'line': b'[ 31%] Built target system_monitor__rosidl_typesupport_fastrtps_cpp\n'}
+[6.961913] (system_monitor) StdoutLine: {'line': b'[ 37%] Built target system_monitor__rosidl_typesupport_cpp\n'}
+[6.964429] (system_monitor) StdoutLine: {'line': b'[ 39%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[6.971675] (system_monitor) StdoutLine: {'line': b'[ 39%] Built target system_monitor__rosidl_typesupport_c_autogen\n'}
+[6.972915] (system_monitor) StdoutLine: {'line': b'[ 39%] Built target system_monitor__rosidl_typesupport_fastrtps_c_autogen\n'}
+[6.976115] (system_monitor) StdoutLine: {'line': b'[ 40%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target subscriber_gui_node\x1b[0m\n'}
+[6.976809] (system_monitor) StdoutLine: {'line': b'[ 42%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target publisher_node\x1b[0m\n'}
+[6.977358] (system_monitor) StdoutLine: {'line': b'[ 42%] Built target system_monitor__rosidl_typesupport_introspection_c_autogen\n'}
+[6.979799] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_c\x1b[0m\n'}
+[6.980169] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[6.984133] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[6.988675] (system_monitor) StdoutLine: {'line': b'[ 49%] Built target system_monitor__rosidl_typesupport_c\n'}
+[6.988997] (system_monitor) StdoutLine: {'line': b'[ 55%] Built target system_monitor__rosidl_typesupport_fastrtps_c\n'}
+[6.992462] (system_monitor) StdoutLine: {'line': b'[ 55%] Built target publisher_node_autogen\n'}
+[6.995724] (system_monitor) StdoutLine: {'line': b'[ 62%] Built target system_monitor__rosidl_typesupport_introspection_c\n'}
+[7.000344] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target publisher_node\x1b[0m\n'}
+[7.010146] (system_monitor) StdoutLine: {'line': b'[ 62%] Built target system_monitor\n'}
+[7.012478] (system_monitor) StdoutLine: {'line': b'[ 67%] Built target publisher_node\n'}
+[7.021439] (-) TimerEvent: {}
+[7.023180] (system_monitor) StdoutLine: {'line': b'[ 68%] Built target system_monitor__py\n'}
+[7.036289] (system_monitor) StdoutLine: {'line': b'[ 70%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_generator_py\x1b[0m\n'}
+[7.049710] (system_monitor) StdoutLine: {'line': b'[ 70%] Built target system_monitor__rosidl_generator_py_autogen\n'}
+[7.056378] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_generator_py\x1b[0m\n'}
+[7.065041] (system_monitor) StdoutLine: {'line': b'[ 75%] Built target system_monitor__rosidl_generator_py\n'}
+[7.066072] (system_monitor) StdoutLine: {'line': b'running egg_info\n'}
+[7.067077] (system_monitor) StdoutLine: {'line': b'writing system_monitor.egg-info/PKG-INFO\n'}
+[7.067171] (system_monitor) StdoutLine: {'line': b'writing dependency_links to system_monitor.egg-info/dependency_links.txt\n'}
+[7.067206] (system_monitor) StdoutLine: {'line': b'writing top-level names to system_monitor.egg-info/top_level.txt\n'}
+[7.068446] (system_monitor) StdoutLine: {'line': b"reading manifest file 'system_monitor.egg-info/SOURCES.txt'\n"}
+[7.068725] (system_monitor) StdoutLine: {'line': b"writing manifest file 'system_monitor.egg-info/SOURCES.txt'\n"}
+[7.078821] (system_monitor) StdoutLine: {'line': b'[ 77%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[7.079565] (system_monitor) StdoutLine: {'line': b'[ 78%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[7.079848] (system_monitor) StdoutLine: {'line': b'[ 80%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[7.086656] (system_monitor) StdoutLine: {'line': b'[ 80%] Built target ament_cmake_python_build_system_monitor_egg\n'}
+[7.091180] (system_monitor) StdoutLine: {'line': b'[ 80%] Built target system_monitor__rosidl_typesupport_c__pyext_autogen\n'}
+[7.091567] (system_monitor) StdoutLine: {'line': b'[ 80%] Built target system_monitor__rosidl_typesupport_introspection_c__pyext_autogen\n'}
+[7.091659] (system_monitor) StdoutLine: {'line': b'[ 80%] Built target system_monitor__rosidl_typesupport_fastrtps_c__pyext_autogen\n'}
+[7.098303] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[7.098540] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[7.098592] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[7.106165] (system_monitor) StdoutLine: {'line': b'[ 85%] Built target system_monitor__rosidl_typesupport_fastrtps_c__pyext\n'}
+[7.106413] (system_monitor) StdoutLine: {'line': b'[ 90%] Built target system_monitor__rosidl_typesupport_introspection_c__pyext\n'}
+[7.107167] (system_monitor) StdoutLine: {'line': b'[ 95%] Built target system_monitor__rosidl_typesupport_c__pyext\n'}
+[7.121823] (-) TimerEvent: {}
+[7.222142] (-) TimerEvent: {}
+[7.303104] (system_monitor) StdoutLine: {'line': b'[ 95%] Built target subscriber_gui_node_autogen\n'}
+[7.309697] (system_monitor) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target subscriber_gui_node\x1b[0m\n'}
+[7.320206] (system_monitor) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding CXX object CMakeFiles/subscriber_gui_node.dir/src/subscriber_gui_node.cpp.o\x1b[0m\n'}
+[7.322215] (-) TimerEvent: {}
+[7.422555] (-) TimerEvent: {}
+[7.522818] (-) TimerEvent: {}
+[7.623161] (-) TimerEvent: {}
+[7.723448] (-) TimerEvent: {}
+[7.823759] (-) TimerEvent: {}
+[7.924066] (-) TimerEvent: {}
+[8.024488] (-) TimerEvent: {}
+[8.124825] (-) TimerEvent: {}
+[8.225326] (-) TimerEvent: {}
+[8.325692] (-) TimerEvent: {}
+[8.426190] (-) TimerEvent: {}
+[8.526545] (-) TimerEvent: {}
+[8.626873] (-) TimerEvent: {}
+[8.727300] (-) TimerEvent: {}
+[8.827611] (-) TimerEvent: {}
+[8.928043] (-) TimerEvent: {}
+[9.028502] (-) TimerEvent: {}
+[9.128827] (-) TimerEvent: {}
+[9.229297] (-) TimerEvent: {}
+[9.329649] (-) TimerEvent: {}
+[9.430195] (-) TimerEvent: {}
+[9.530731] (-) TimerEvent: {}
+[9.631203] (-) TimerEvent: {}
+[9.731661] (-) TimerEvent: {}
+[9.832074] (-) TimerEvent: {}
+[9.932508] (-) TimerEvent: {}
+[10.033011] (-) TimerEvent: {}
+[10.133366] (-) TimerEvent: {}
+[10.233840] (-) TimerEvent: {}
+[10.334262] (-) TimerEvent: {}
+[10.434709] (-) TimerEvent: {}
+[10.535225] (-) TimerEvent: {}
+[10.635740] (-) TimerEvent: {}
+[10.736332] (-) TimerEvent: {}
+[10.836829] (-) TimerEvent: {}
+[10.937274] (-) TimerEvent: {}
+[11.037781] (-) TimerEvent: {}
+[11.138387] (-) TimerEvent: {}
+[11.238888] (-) TimerEvent: {}
+[11.339183] (-) TimerEvent: {}
+[11.439539] (-) TimerEvent: {}
+[11.540021] (-) TimerEvent: {}
+[11.640433] (-) TimerEvent: {}
+[11.740822] (-) TimerEvent: {}
+[11.841347] (-) TimerEvent: {}
+[11.941912] (-) TimerEvent: {}
+[12.042441] (-) TimerEvent: {}
+[12.142861] (-) TimerEvent: {}
+[12.243344] (-) TimerEvent: {}
+[12.343852] (-) TimerEvent: {}
+[12.444202] (-) TimerEvent: {}
+[12.544645] (-) TimerEvent: {}
+[12.645043] (-) TimerEvent: {}
+[12.745460] (-) TimerEvent: {}
+[12.845910] (-) TimerEvent: {}
+[12.946358] (-) TimerEvent: {}
+[13.046770] (-) TimerEvent: {}
+[13.147187] (system_monitor) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking CXX executable subscriber_gui_node\x1b[0m\n'}
+[13.147351] (-) TimerEvent: {}
+[13.247556] (-) TimerEvent: {}
+[13.347965] (-) TimerEvent: {}
+[13.448346] (-) TimerEvent: {}
+[13.548811] (-) TimerEvent: {}
+[13.649159] (-) TimerEvent: {}
+[13.749475] (-) TimerEvent: {}
+[13.759769] (system_monitor) StdoutLine: {'line': b'[100%] Built target subscriber_gui_node\n'}
+[13.768568] (system_monitor) CommandEnded: {'returncode': 0}
+[13.769303] (system_monitor) JobProgress: {'identifier': 'system_monitor', 'progress': 'install'}
+[13.775017] (system_monitor) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/paul/ros/ros2_ws/build/system_monitor'], 'cwd': '/home/paul/ros/ros2_ws/build/system_monitor', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890'), ('no_proxy', '172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,192.168.*,127.*,localhost,<local>'), ('USER', 'paul'), ('GIT_ASKPASS', '/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/paul/ros/ros2_ws/install/system_monitor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/paul'), ('OLDPWD', '/home/paul/ros'), ('TERM_PROGRAM_VERSION', '1.111.0'), ('NO_PROXY', '172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,192.168.*,127.*,localhost,<local>'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-957c904e-40ad-491d-81fa-f059c2c2bcbd.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/paul/.vscode-server/extensions/ms-python.debugpy-2025.18.0/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('WINDOWS_IP', '10.255.255.254'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7890'), ('COLCON_PREFIX_PATH', '/home/paul/ros/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'paul'), ('NAME', 'Code'), ('WSL_INTEROP', '/run/WSL/527_interop'), ('http_proxy', 'http://127.0.0.1:7890'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_SSE_PORT', '47045'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/paul/.npm-global/bin:/home/paul/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/paul/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/paul/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/bin/remote-cli:/home/paul/.npm-global/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.3.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Users/deng/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/libnvvp:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Recovery/OEM/Backup/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2024.1.1/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/a/mingw64/bin:/mnt/a/cmake/bin:/mnt/c/Users/deng/AppData/Local/Programs/cursor/resources/app/bin:/mnt/a/anaconda:/mnt/a/anaconda/Scripts:/mnt/a/anaconda/Library/bin:/mnt/a/SDL2-devel-2.26.5-VC/SDL2-2.26.5/lib/x64:/mnt/a/Qt/6.9.2/mingw_64/bin:/mnt/a/jdk21/bin:/mnt/a/Git/cmd:/mnt/a/cursor/resources/app/bin:/mnt/a/MySQL/Server/bin:/mnt/a/Docker/resources/bin:/mnt/a/Maven/apache-maven-3.9.12-bin/apache-maven-3.9.12/bin:/mnt/a/MySQL/Shell/bin/:/mnt/c/Users/deng/scoop/shims:/mnt/a/python/Scripts/:/mnt/a/python/:/mnt/c/Users/deng/AppData/Local/Microsoft/WindowsApps:/mnt/a/PyCharm Community Edition 2024.3/bin:/mnt/e/min/MinGW/bin:/mnt/c/Users/deng/AppData/Local/Programs/Ollama:/mnt/a/IntelliJ IDEA Community Edition 2024.3.3/bin:/mnt/a/SDL2-devel-2.26.5-VC/SDL2-2.26.5/lib/x64:/mnt/a/CLion 2025.1.3/bin:/mnt/a/vscode/Microsoft VS Code/bin:/snap/bin:/home/paul/.vscode-server/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/paul/.vscode-server/extensions/ms-python.debugpy-2025.18.0/.noConfigDebugAdapterEndpoints/endpoint-37494a1f08c8b1ac.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/home/paul/.vscode-server/data/User/workspaceStorage/462f2ccda11cd7e1cf36b6e791a17c12/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-36c8077588.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/paul/ros/ros2_ws/install/system_monitor:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/paul/ros/ros2_ws/build/system_monitor'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/paul/ros/ros2_ws/install/system_monitor:/opt/ros/humble'), ('WSLENV', 'ELECTRON_RUN_AS_NODE/w:')]), 'shell': False}
+[13.780174] (system_monitor) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[13.780432] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/ament_index/resource_index/rosidl_interfaces/system_monitor\n'}
+[13.780486] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor\n'}
+[13.780515] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg\n'}
+[13.780542] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/system_info.h\n'}
+[13.780567] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_generator_c__visibility_control.h\n'}
+[13.780624] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail\n'}
+[13.780652] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__type_support.h\n'}
+[13.780803] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__functions.h\n'}
+[13.780962] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__struct.h\n'}
+[13.781028] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__functions.c\n'}
+[13.781060] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/library_path.sh\n'}
+[13.781166] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/library_path.dsv\n'}
+[13.781203] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_generator_c.so\n'}
+[13.781269] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor\n'}
+[13.781302] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg\n'}
+[13.781440] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[13.781585] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail\n'}
+[13.781737] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__rosidl_typesupport_fastrtps_c.h\n'}
+[13.781803] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_fastrtps_c.so\n'}
+[13.781835] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor\n'}
+[13.781866] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg\n'}
+[13.781924] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[13.781997] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/system_info.hpp\n'}
+[13.782081] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail\n'}
+[13.782164] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__traits.hpp\n'}
+[13.782250] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__type_support.hpp\n'}
+[13.782334] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__struct.hpp\n'}
+[13.782422] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__builder.hpp\n'}
+[13.782506] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor\n'}
+[13.782594] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg\n'}
+[13.782678] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[13.782761] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail\n'}
+[13.782843] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/dds_fastrtps\n'}
+[13.782926] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[13.783008] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_fastrtps_cpp.so\n'}
+[13.783090] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor\n'}
+[13.783172] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg\n'}
+[13.783247] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[13.783301] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail\n'}
+[13.783329] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__type_support.c\n'}
+[13.783418] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__rosidl_typesupport_introspection_c.h\n'}
+[13.783480] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_introspection_c.so\n'}
+[13.783511] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_c.so\n'}
+[13.783717] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor\n'}
+[13.783854] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg\n'}
+[13.783910] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail\n'}
+[13.783940] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__type_support.cpp\n'}
+[13.783966] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[13.783992] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_introspection_cpp.so\n'}
+[13.784015] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_cpp.so\n'}
+[13.784039] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/pythonpath.sh\n'}
+[13.784061] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/pythonpath.dsv\n'}
+[13.784085] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info\n'}
+[13.784108] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[13.784131] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[13.784158] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[13.784179] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[13.784201] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor\n'}
+[13.784227] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[13.784251] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/__init__.py\n'}
+[13.784274] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[13.784299] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/_system_monitor_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[13.784321] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/_system_monitor_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[13.784343] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg\n'}
+[13.784364] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg/__init__.py\n'}
+[13.784386] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg/_system_info_s.c\n'}
+[13.784407] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg/_system_info.py\n'}
+[13.784428] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[13.784449] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/_system_monitor_s.ep.rosidl_typesupport_c.c\n'}
+[13.784471] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/libsystem_monitor__rosidl_generator_py.so\n'}
+[13.803415] (system_monitor) StdoutLine: {'line': b"Listing '/home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor'...\n"}
+[13.803564] (system_monitor) StdoutLine: {'line': b"Compiling '/home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/__init__.py'...\n"}
+[13.803609] (system_monitor) StdoutLine: {'line': b"Listing '/home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg'...\n"}
+[13.806551] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[13.806793] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[13.806864] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[13.807032] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_generator_py.so\n'}
+[13.807085] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/msg/SystemInfo.idl\n'}
+[13.807115] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/msg/SystemInfo.msg\n'}
+[13.807237] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/system_monitor/publisher_node\n'}
+[13.807407] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/lib/system_monitor/subscriber_gui_node\n'}
+[13.809944] (system_monitor) StdoutLine: {'line': b'-- Set runtime path of "/home/paul/ros/ros2_ws/install/system_monitor/lib/system_monitor/subscriber_gui_node" to ""\n'}
+[13.810122] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/ament_index/resource_index/package_run_dependencies/system_monitor\n'}
+[13.810536] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/ament_index/resource_index/parent_prefix_path/system_monitor\n'}
+[13.810602] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/ament_prefix_path.sh\n'}
+[13.810659] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/ament_prefix_path.dsv\n'}
+[13.810883] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/path.sh\n'}
+[13.810972] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/path.dsv\n'}
+[13.811061] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/local_setup.bash\n'}
+[13.811157] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/local_setup.sh\n'}
+[13.811220] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/local_setup.zsh\n'}
+[13.811263] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/local_setup.dsv\n'}
+[13.811317] (system_monitor) StdoutLine: {'line': b'-- Installing: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/package.dsv\n'}
+[13.811403] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/ament_index/resource_index/packages/system_monitor\n'}
+[13.811635] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_cExport.cmake\n'}
+[13.811702] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_cExport-noconfig.cmake\n'}
+[13.811733] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[13.811758] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[13.811791] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_cppExport.cmake\n'}
+[13.811818] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[13.811852] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[13.811879] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_introspection_cExport.cmake\n'}
+[13.811902] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[13.811933] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_cExport.cmake\n'}
+[13.811967] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[13.811995] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[13.812031] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[13.812056] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_cppExport.cmake\n'}
+[13.812078] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[13.812101] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_pyExport.cmake\n'}
+[13.812130] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_pyExport-noconfig.cmake\n'}
+[13.812157] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/rosidl_cmake-extras.cmake\n'}
+[13.812181] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[13.812215] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[13.812238] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[13.812263] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[13.812286] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[13.812318] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[13.812346] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitorConfig.cmake\n'}
+[13.812379] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitorConfig-version.cmake\n'}
+[13.812404] (system_monitor) StdoutLine: {'line': b'-- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/package.xml\n'}
+[13.813147] (system_monitor) CommandEnded: {'returncode': 0}
+[13.826253] (system_monitor) JobEnded: {'identifier': 'system_monitor', 'rc': 0}
+[13.827304] (-) EventReactorShutdown: {}

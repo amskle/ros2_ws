@@ -1,0 +1,6 @@
+{
+  "package_name": "system_monitor",
+  "non_idl_tuples": [
+    "/home/paul/ros/ros2_ws/src/system_monitor/system_monitor:msg/SystemInfo.msg"
+  ]
+}

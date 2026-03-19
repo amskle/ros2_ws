@@ -1,0 +1,426 @@
+[0.014s] Invoking command in '/home/paul/ros/ros2_ws/build/system_monitor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/paul/ros/ros2_ws/build/system_monitor -- -j20 -l20
+[0.085s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.190s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.383s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.386s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.396s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.406s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.420s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.455s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.457s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[6.488s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.553s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[6.822s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[7.013s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[7.086s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.103s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[7.119s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[7.119s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[7.119s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[7.129s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[7.149s] -- Added test 'copyright' to check source files copyright and LICENSE
+[7.149s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[7.150s] -- Configured cppcheck include dirs: 
+[7.150s] -- Configured cppcheck exclude dirs and/or files: 
+[7.150s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[7.150s] -- Configured cpplint exclude dirs and/or files: 
+[7.151s] -- Added test 'lint_cmake' to check CMake code style
+[7.152s] -- Added test 'uncrustify' to check C / C++ code style
+[7.152s] -- Configured uncrustify additional arguments: 
+[7.153s] -- Added test 'xmllint' to check XML markup files
+[7.155s] -- Configuring done
+[7.200s] [33mCMake Warning (dev) in CMakeLists.txt:
+[7.200s]   Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.
+[7.200s]   Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy
+[7.200s]   command to set the policy and suppress this warning.
+[7.200s] 
+[7.200s]   For compatibility, CMake is excluding the GENERATED source file(s):
+[7.200s] 
+[7.200s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_c/system_monitor/msg/system_info.h"
+[7.200s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_c/system_monitor/msg/detail/system_info__functions.h"
+[7.200s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_c/system_monitor/msg/detail/system_info__struct.h"
+[7.200s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_c/system_monitor/msg/detail/system_info__type_support.h"
+[7.200s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_c/system_monitor/msg/detail/system_info__functions.c"
+[7.200s] 
+[7.200s]   from processing by AUTOMOC and AUTOUIC.  If any of the files should be
+[7.200s]   processed, set CMP0071 to NEW.  If any of the files should not be
+[7.200s]   processed, explicitly exclude them by setting the source file property
+[7.200s]   SKIP_AUTOGEN:
+[7.200s] 
+[7.200s]     set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)
+[7.200s] 
+[7.200s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.200s] [0m
+[7.201s] [33mCMake Warning (dev) in CMakeLists.txt:
+[7.201s]   Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.
+[7.201s]   Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy
+[7.201s]   command to set the policy and suppress this warning.
+[7.201s] 
+[7.201s]   For compatibility, CMake is excluding the GENERATED source file(s):
+[7.201s] 
+[7.201s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_fastrtps_c/system_monitor/msg/detail/system_info__rosidl_typesupport_fastrtps_c.h"
+[7.201s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_fastrtps_c/system_monitor/msg/detail/system_info__type_support_c.cpp"
+[7.201s] 
+[7.201s]   from processing by AUTOMOC and AUTOUIC.  If any of the files should be
+[7.201s]   processed, set CMP0071 to NEW.  If any of the files should not be
+[7.201s]   processed, explicitly exclude them by setting the source file property
+[7.201s]   SKIP_AUTOGEN:
+[7.201s] 
+[7.201s]     set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)
+[7.201s] 
+[7.201s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.202s] [0m
+[7.202s] [33mCMake Warning (dev) in CMakeLists.txt:
+[7.202s]   Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.
+[7.202s]   Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy
+[7.202s]   command to set the policy and suppress this warning.
+[7.202s] 
+[7.202s]   For compatibility, CMake is excluding the GENERATED source file(s):
+[7.202s] 
+[7.202s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_fastrtps_cpp/system_monitor/msg/detail/dds_fastrtps/system_info__type_support.cpp"
+[7.202s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_fastrtps_cpp/system_monitor/msg/detail/system_info__rosidl_typesupport_fastrtps_cpp.hpp"
+[7.202s] 
+[7.202s]   from processing by AUTOMOC and AUTOUIC.  If any of the files should be
+[7.202s]   processed, set CMP0071 to NEW.  If any of the files should not be
+[7.202s]   processed, explicitly exclude them by setting the source file property
+[7.202s]   SKIP_AUTOGEN:
+[7.202s] 
+[7.202s]     set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)
+[7.202s] 
+[7.202s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.202s] [0m
+[7.202s] [33mCMake Warning (dev) in CMakeLists.txt:
+[7.203s]   Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.
+[7.203s]   Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy
+[7.203s]   command to set the policy and suppress this warning.
+[7.203s] 
+[7.203s]   For compatibility, CMake is excluding the GENERATED source file(s):
+[7.203s] 
+[7.203s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_introspection_c/system_monitor/msg/detail/system_info__rosidl_typesupport_introspection_c.h"
+[7.203s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_introspection_c/system_monitor/msg/detail/system_info__type_support.c"
+[7.203s] 
+[7.203s]   from processing by AUTOMOC and AUTOUIC.  If any of the files should be
+[7.203s]   processed, set CMP0071 to NEW.  If any of the files should not be
+[7.203s]   processed, explicitly exclude them by setting the source file property
+[7.203s]   SKIP_AUTOGEN:
+[7.203s] 
+[7.203s]     set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)
+[7.203s] 
+[7.203s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.203s] [0m
+[7.203s] [33mCMake Warning (dev) in CMakeLists.txt:
+[7.203s]   Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.
+[7.203s]   Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy
+[7.203s]   command to set the policy and suppress this warning.
+[7.203s] 
+[7.204s]   For compatibility, CMake is excluding the GENERATED source file(s):
+[7.204s] 
+[7.204s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_c/system_monitor/msg/system_info__type_support.cpp"
+[7.204s] 
+[7.204s]   from processing by AUTOMOC and AUTOUIC.  If any of the files should be
+[7.204s]   processed, set CMP0071 to NEW.  If any of the files should not be
+[7.204s]   processed, explicitly exclude them by setting the source file property
+[7.204s]   SKIP_AUTOGEN:
+[7.204s] 
+[7.204s]     set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)
+[7.204s] 
+[7.204s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.204s] [0m
+[7.204s] [33mCMake Warning (dev) in CMakeLists.txt:
+[7.204s]   Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.
+[7.204s]   Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy
+[7.204s]   command to set the policy and suppress this warning.
+[7.204s] 
+[7.204s]   For compatibility, CMake is excluding the GENERATED source file(s):
+[7.204s] 
+[7.204s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_introspection_cpp/system_monitor/msg/detail/system_info__rosidl_typesupport_introspection_cpp.hpp"
+[7.204s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_introspection_cpp/system_monitor/msg/detail/system_info__type_support.cpp"
+[7.204s] 
+[7.204s]   from processing by AUTOMOC and AUTOUIC.  If any of the files should be
+[7.204s]   processed, set CMP0071 to NEW.  If any of the files should not be
+[7.204s]   processed, explicitly exclude them by setting the source file property
+[7.204s]   SKIP_AUTOGEN:
+[7.204s] 
+[7.204s]     set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)
+[7.204s] 
+[7.204s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.204s] [0m
+[7.204s] [33mCMake Warning (dev) in CMakeLists.txt:
+[7.204s]   Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.
+[7.204s]   Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy
+[7.204s]   command to set the policy and suppress this warning.
+[7.204s] 
+[7.204s]   For compatibility, CMake is excluding the GENERATED source file(s):
+[7.204s] 
+[7.204s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_typesupport_cpp/system_monitor/msg/system_info__type_support.cpp"
+[7.204s] 
+[7.204s]   from processing by AUTOMOC and AUTOUIC.  If any of the files should be
+[7.204s]   processed, set CMP0071 to NEW.  If any of the files should not be
+[7.204s]   processed, explicitly exclude them by setting the source file property
+[7.204s]   SKIP_AUTOGEN:
+[7.204s] 
+[7.204s]     set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)
+[7.205s] 
+[7.205s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.205s] [0m
+[7.205s] [33mCMake Warning (dev) in CMakeLists.txt:
+[7.205s]   Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.
+[7.205s]   Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy
+[7.205s]   command to set the policy and suppress this warning.
+[7.205s] 
+[7.205s]   For compatibility, CMake is excluding the GENERATED source file(s):
+[7.205s] 
+[7.205s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_py/system_monitor/msg/_system_info_s.c"
+[7.205s] 
+[7.205s]   from processing by AUTOMOC and AUTOUIC.  If any of the files should be
+[7.205s]   processed, set CMP0071 to NEW.  If any of the files should not be
+[7.205s]   processed, explicitly exclude them by setting the source file property
+[7.205s]   SKIP_AUTOGEN:
+[7.205s] 
+[7.205s]     set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)
+[7.205s] 
+[7.205s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.205s] [0m
+[7.205s] [33mCMake Warning (dev) in CMakeLists.txt:
+[7.205s]   Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.
+[7.205s]   Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy
+[7.205s]   command to set the policy and suppress this warning.
+[7.205s] 
+[7.205s]   For compatibility, CMake is excluding the GENERATED source file(s):
+[7.205s] 
+[7.205s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_py/system_monitor/_system_monitor_s.ep.rosidl_typesupport_fastrtps_c.c"
+[7.205s] 
+[7.205s]   from processing by AUTOMOC and AUTOUIC.  If any of the files should be
+[7.205s]   processed, set CMP0071 to NEW.  If any of the files should not be
+[7.205s]   processed, explicitly exclude them by setting the source file property
+[7.205s]   SKIP_AUTOGEN:
+[7.205s] 
+[7.205s]     set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)
+[7.205s] 
+[7.205s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.205s] [0m
+[7.205s] [33mCMake Warning (dev) in CMakeLists.txt:
+[7.205s]   Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.
+[7.205s]   Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy
+[7.205s]   command to set the policy and suppress this warning.
+[7.206s] 
+[7.206s]   For compatibility, CMake is excluding the GENERATED source file(s):
+[7.206s] 
+[7.206s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_py/system_monitor/_system_monitor_s.ep.rosidl_typesupport_introspection_c.c"
+[7.206s] 
+[7.206s]   from processing by AUTOMOC and AUTOUIC.  If any of the files should be
+[7.206s]   processed, set CMP0071 to NEW.  If any of the files should not be
+[7.206s]   processed, explicitly exclude them by setting the source file property
+[7.206s]   SKIP_AUTOGEN:
+[7.206s] 
+[7.206s]     set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)
+[7.206s] 
+[7.206s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.206s] [0m
+[7.206s] [33mCMake Warning (dev) in CMakeLists.txt:
+[7.206s]   Policy CMP0071 is not set: Let AUTOMOC and AUTOUIC process GENERATED files.
+[7.206s]   Run "cmake --help-policy CMP0071" for policy details.  Use the cmake_policy
+[7.206s]   command to set the policy and suppress this warning.
+[7.206s] 
+[7.206s]   For compatibility, CMake is excluding the GENERATED source file(s):
+[7.206s] 
+[7.206s]     "/home/paul/ros/ros2_ws/build/system_monitor/rosidl_generator_py/system_monitor/_system_monitor_s.ep.rosidl_typesupport_c.c"
+[7.206s] 
+[7.206s]   from processing by AUTOMOC and AUTOUIC.  If any of the files should be
+[7.206s]   processed, set CMP0071 to NEW.  If any of the files should not be
+[7.206s]   processed, explicitly exclude them by setting the source file property
+[7.206s]   SKIP_AUTOGEN:
+[7.206s] 
+[7.206s]     set_property(SOURCE file.h PROPERTY SKIP_AUTOGEN ON)
+[7.206s] 
+[7.206s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.206s] [0m
+[7.274s] -- Generating done
+[7.286s] -- Build files have been written to: /home/paul/ros/ros2_ws/build/system_monitor
+[7.317s] [  1%] [34m[1mAutomatic MOC and UIC for target system_monitor__rosidl_generator_c[0m
+[7.317s] [  3%] Built target system_monitor__cpp
+[7.328s] [  3%] Built target ament_cmake_python_copy_system_monitor
+[7.331s] [  6%] [34m[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_fastrtps_cpp[0m
+[7.331s] [  6%] [34m[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_cpp[0m
+[7.332s] [  6%] Built target system_monitor__rosidl_generator_c_autogen
+[7.332s] [  8%] [34m[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_introspection_cpp[0m
+[7.339s] [35m[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_generator_c[0m
+[7.345s] [  8%] Built target system_monitor__rosidl_typesupport_cpp_autogen
+[7.346s] [  8%] Built target system_monitor__rosidl_typesupport_fastrtps_cpp_autogen
+[7.346s] [  8%] Built target system_monitor__rosidl_typesupport_introspection_cpp_autogen
+[7.346s] [ 14%] Built target system_monitor__rosidl_generator_c
+[7.353s] [35m[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_cpp[0m
+[7.353s] [35m[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_fastrtps_cpp[0m
+[7.353s] [35m[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_introspection_cpp[0m
+[7.360s] [ 18%] [34m[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_c[0m
+[7.360s] [ 16%] [34m[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_introspection_c[0m
+[7.361s] [ 24%] Built target system_monitor__rosidl_typesupport_introspection_cpp
+[7.361s] [ 31%] Built target system_monitor__rosidl_typesupport_fastrtps_cpp
+[7.362s] [ 37%] Built target system_monitor__rosidl_typesupport_cpp
+[7.374s] [ 39%] [34m[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_fastrtps_c[0m
+[7.374s] [ 39%] Built target system_monitor__rosidl_typesupport_c_autogen
+[7.374s] [ 39%] Built target system_monitor__rosidl_typesupport_introspection_c_autogen
+[7.376s] [ 40%] [34m[1mAutomatic MOC and UIC for target publisher_node[0m
+[7.378s] [ 42%] [34m[1mAutomatic MOC and UIC for target subscriber_gui_node[0m
+[7.383s] [35m[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_c[0m
+[7.383s] [35m[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_introspection_c[0m
+[7.389s] [ 42%] Built target system_monitor__rosidl_typesupport_fastrtps_c_autogen
+[7.391s] [ 49%] Built target system_monitor__rosidl_typesupport_introspection_c
+[7.392s] [ 55%] Built target system_monitor__rosidl_typesupport_c
+[7.392s] [ 55%] Built target publisher_node_autogen
+[7.393s] [ 55%] Built target subscriber_gui_node_autogen
+[7.398s] [35m[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_fastrtps_c[0m
+[7.400s] [35m[1mConsolidate compiler generated dependencies of target publisher_node[0m
+[7.401s] [35m[1mConsolidate compiler generated dependencies of target subscriber_gui_node[0m
+[7.407s] [ 62%] Built target system_monitor__rosidl_typesupport_fastrtps_c
+[7.412s] [ 72%] Built target subscriber_gui_node
+[7.412s] [ 72%] Built target publisher_node
+[7.420s] [ 72%] Built target system_monitor
+[7.433s] [ 73%] Built target system_monitor__py
+[7.446s] [ 75%] [34m[1mAutomatic MOC and UIC for target system_monitor__rosidl_generator_py[0m
+[7.459s] [ 75%] Built target system_monitor__rosidl_generator_py_autogen
+[7.466s] [35m[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_generator_py[0m
+[7.471s] running egg_info
+[7.472s] writing system_monitor.egg-info/PKG-INFO
+[7.472s] writing dependency_links to system_monitor.egg-info/dependency_links.txt
+[7.472s] writing top-level names to system_monitor.egg-info/top_level.txt
+[7.474s] [ 80%] Built target system_monitor__rosidl_generator_py
+[7.475s] reading manifest file 'system_monitor.egg-info/SOURCES.txt'
+[7.476s] writing manifest file 'system_monitor.egg-info/SOURCES.txt'
+[7.488s] [ 81%] [34m[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_fastrtps_c__pyext[0m
+[7.488s] [ 83%] [34m[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_introspection_c__pyext[0m
+[7.488s] [ 85%] [34m[1mAutomatic MOC and UIC for target system_monitor__rosidl_typesupport_c__pyext[0m
+[7.496s] [ 85%] Built target ament_cmake_python_build_system_monitor_egg
+[7.505s] [ 85%] Built target system_monitor__rosidl_typesupport_fastrtps_c__pyext_autogen
+[7.505s] [ 85%] Built target system_monitor__rosidl_typesupport_c__pyext_autogen
+[7.505s] [ 85%] Built target system_monitor__rosidl_typesupport_introspection_c__pyext_autogen
+[7.512s] [35m[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_fastrtps_c__pyext[0m
+[7.512s] [35m[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_c__pyext[0m
+[7.520s] [ 90%] Built target system_monitor__rosidl_typesupport_fastrtps_c__pyext
+[7.521s] [ 95%] Built target system_monitor__rosidl_typesupport_c__pyext
+[7.527s] [35m[1mConsolidate compiler generated dependencies of target system_monitor__rosidl_typesupport_introspection_c__pyext[0m
+[7.535s] [100%] Built target system_monitor__rosidl_typesupport_introspection_c__pyext
+[7.543s] Invoked command in '/home/paul/ros/ros2_ws/build/system_monitor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/paul/ros/ros2_ws/build/system_monitor -- -j20 -l20
+[7.549s] Invoking command in '/home/paul/ros/ros2_ws/build/system_monitor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/paul/ros/ros2_ws/build/system_monitor
+[7.555s] -- Install configuration: ""
+[7.555s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/ament_index/resource_index/rosidl_interfaces/system_monitor
+[7.555s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor
+[7.555s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg
+[7.555s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/system_info.h
+[7.555s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_generator_c__visibility_control.h
+[7.556s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail
+[7.556s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__type_support.h
+[7.556s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__functions.h
+[7.556s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__struct.h
+[7.556s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__functions.c
+[7.556s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/library_path.sh
+[7.556s] -- Installing: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/library_path.dsv
+[7.556s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_generator_c.so
+[7.556s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor
+[7.556s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg
+[7.556s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[7.556s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail
+[7.556s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__rosidl_typesupport_fastrtps_c.h
+[7.556s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_fastrtps_c.so
+[7.557s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor
+[7.557s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg
+[7.557s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_generator_cpp__visibility_control.hpp
+[7.557s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/system_info.hpp
+[7.557s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail
+[7.557s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__traits.hpp
+[7.557s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__type_support.hpp
+[7.557s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__struct.hpp
+[7.557s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__builder.hpp
+[7.557s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor
+[7.557s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg
+[7.557s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/dds_fastrtps
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__rosidl_typesupport_fastrtps_cpp.hpp
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_fastrtps_cpp.so
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__type_support.c
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__rosidl_typesupport_introspection_c.h
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_introspection_c.so
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_c.so
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg
+[7.558s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__type_support.cpp
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/include/system_monitor/system_monitor/msg/detail/system_info__rosidl_typesupport_introspection_cpp.hpp
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_introspection_cpp.so
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_typesupport_cpp.so
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/pythonpath.sh
+[7.559s] -- Installing: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/pythonpath.dsv
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info
+[7.559s] -- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info/dependency_links.txt
+[7.559s] -- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info/top_level.txt
+[7.559s] -- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info/PKG-INFO
+[7.559s] -- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor-1.0.0-py3.10.egg-info/SOURCES.txt
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[7.559s] -- Installing: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/__init__.py
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/_system_monitor_s.ep.rosidl_typesupport_fastrtps_c.c
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/_system_monitor_s.ep.rosidl_typesupport_introspection_c.c
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg/__init__.py
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg/_system_info_s.c
+[7.559s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg/_system_info.py
+[7.560s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[7.560s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/_system_monitor_s.ep.rosidl_typesupport_c.c
+[7.560s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/libsystem_monitor__rosidl_generator_py.so
+[7.581s] Listing '/home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor'...
+[7.581s] Compiling '/home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/__init__.py'...
+[7.581s] Listing '/home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/msg'...
+[7.584s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[7.585s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[7.585s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/local/lib/python3.10/dist-packages/system_monitor/system_monitor_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[7.585s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/libsystem_monitor__rosidl_generator_py.so
+[7.585s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/msg/SystemInfo.idl
+[7.585s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/msg/SystemInfo.msg
+[7.585s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/system_monitor/publisher_node
+[7.585s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/lib/system_monitor/subscriber_gui_node
+[7.586s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/ament_index/resource_index/package_run_dependencies/system_monitor
+[7.586s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/ament_index/resource_index/parent_prefix_path/system_monitor
+[7.586s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/ament_prefix_path.sh
+[7.586s] -- Installing: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/ament_prefix_path.dsv
+[7.586s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/path.sh
+[7.586s] -- Installing: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/environment/path.dsv
+[7.587s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/local_setup.bash
+[7.587s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/local_setup.sh
+[7.587s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/local_setup.zsh
+[7.587s] -- Installing: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/local_setup.dsv
+[7.587s] -- Installing: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/package.dsv
+[7.588s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/ament_index/resource_index/packages/system_monitor
+[7.588s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_cExport.cmake
+[7.588s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_cExport-noconfig.cmake
+[7.588s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_typesupport_fastrtps_cExport.cmake
+[7.588s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[7.588s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_cppExport.cmake
+[7.589s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_typesupport_fastrtps_cppExport.cmake
+[7.589s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[7.589s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_introspection_cExport.cmake
+[7.589s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[7.589s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_cExport.cmake
+[7.589s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_cExport-noconfig.cmake
+[7.589s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_introspection_cppExport.cmake
+[7.589s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[7.589s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_cppExport.cmake
+[7.589s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitor__rosidl_typesupport_cppExport-noconfig.cmake
+[7.589s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_pyExport.cmake
+[7.589s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/export_system_monitor__rosidl_generator_pyExport-noconfig.cmake
+[7.590s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/rosidl_cmake-extras.cmake
+[7.590s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/ament_cmake_export_dependencies-extras.cmake
+[7.590s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/ament_cmake_export_include_directories-extras.cmake
+[7.590s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/ament_cmake_export_libraries-extras.cmake
+[7.590s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/ament_cmake_export_targets-extras.cmake
+[7.590s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[7.590s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[7.590s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitorConfig.cmake
+[7.590s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/cmake/system_monitorConfig-version.cmake
+[7.590s] -- Up-to-date: /home/paul/ros/ros2_ws/install/system_monitor/share/system_monitor/package.xml
+[7.592s] Invoked command in '/home/paul/ros/ros2_ws/build/system_monitor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/paul/ros/ros2_ws/build/system_monitor
